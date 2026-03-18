@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**Abbas01-01/Abbas01-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi 👋 I'm Abbas
 
-Here are some ideas to get you started:
+🎓 Engineering student focused on becoming a Software Developer  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Learning & Working On:
+- Data Structures & Algorithms (DSA)
+- Backend development fundamentals
+- Writing clean and efficient code
+
+🚀 Current Focus:
+- Solving DSA problems consistently
+- Building small but practical projects
+- Understanding how real-world systems work
+
+🛠️ Tech I'm Exploring:
+- C++ / Python
+- Git & GitHub
+- Basics of databases and backend
+
+📈 Goal:
+- Become a strong Software Development Engineer (SDE)
+- Build scalable and real-world projects
